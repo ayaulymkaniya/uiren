@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>Uiren Startup</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="https://www.w3schools.com/w3css/5/w3.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Lato">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+<link rel="stylesheet" href="newcustom.css">
+</head>
+
+<body id="pageBody">
+<header>
+  <nav class="w3-top">
+    <div class="w3-bar w3-black w3-card">
+      <a class="w3-bar-item w3-button w3-padding-large w3-hide-medium w3-hide-large w3-right"
+         href="javascript:void(0)" onclick="myFunction()" title="Toggle Navigation Menu">
+        <i class="fa fa-bars"></i>
+      </a>
+
+      <a href="#" class="w3-bar-item w3-button w3-padding-large">HOME</a>
+      <a href="#about" class="w3-bar-item w3-button w3-padding-large w3-hide-small">ABOUT</a>
+      <a href="#team" class="w3-bar-item w3-button w3-padding-large w3-hide-small">TEAM</a>
+      <a href="#services" class="w3-bar-item w3-button w3-padding-large w3-hide-small">SERVICES</a>
+      <a href="#quiz" class="w3-bar-item w3-button w3-padding-large w3-hide-small">QUIZ</a>
+      <a href="#register" class="w3-bar-item w3-button w3-padding-large w3-hide-small">REGISTER</a>
+      <a href="#contact" class="w3-bar-item w3-button w3-padding-large w3-hide-small">CONTACT</a>
+      <a href="#map" class="w3-bar-item w3-button w3-padding-large w3-hide-small">MAP</a>
+
+      <button id="themeToggle" class="w3-bar-item w3-button w3-right" type="button">DARK MODE</button>
+    </div>
+  </nav>
+
+  <div id="navDemo" class="w3-bar-block w3-black w3-hide w3-hide-large w3-hide-medium w3-top" style="margin-top:46px">
+    <a href="#about" class="w3-bar-item w3-button w3-padding-large" onclick="myFunction()">ABOUT</a>
+    <a href="#team" class="w3-bar-item w3-button w3-padding-large" onclick="myFunction()">TEAM</a>
+    <a href="#services" class="w3-bar-item w3-button w3-padding-large" onclick="myFunction()">SERVICES</a>
+    <a href="#quiz" class="w3-bar-item w3-button w3-padding-large" onclick="myFunction()">QUIZ</a>
+    <a href="#register" class="w3-bar-item w3-button w3-padding-large" onclick="myFunction()">REGISTER</a>
+    <a href="#contact" class="w3-bar-item w3-button w3-padding-large" onclick="myFunction()">CONTACT</a>
+    <a href="#map" class="w3-bar-item w3-button w3-padding-large" onclick="myFunction()">MAP</a>
+  </div>
+</header>
+
+<main class="w3-content" style="max-width:2000px;margin-top:46px">
+
+  <div class="mySlides w3-display-container w3-center">
+    <img src="images/1photo.jpg" alt="photo1" style="width:100%">
+    <div class="w3-display-bottommiddle w3-container w3-text-white w3-padding-32 w3-hide-small">
+      <h3>Uiren Startup</h3>
+      <p><b>Language learning that actually works.</b></p>
+    </div>
+  </div>
+
+  <div class="mySlides w3-display-container w3-center">
+    <img src="images/2photo.jpg" alt="photo2" style="width:100%">
+    <div class="w3-display-bottommiddle w3-container w3-text-white w3-padding-32 w3-hide-small">
+      <h3>Weekly progress</h3>
+      <p><b>Small steps, consistent progress.</b></p>
+    </div>
+  </div>
+
+  <div class="mySlides w3-display-container w3-center">
+    <img src="images/3photo.jpg" alt="photo3" style="width:100%">
+    <div class="w3-display-bottommiddle w3-container w3-text-white w3-padding-32 w3-hide-small">
+      <h3>Real Motivation</h3>
+      <p><b><q>Consistency beats cramming.</q></b></p>
+    </div>
+  </div>
+
+  <section class="w3-container w3-content w3-center w3-padding-64 page-section" style="max-width:800px" id="about">
+    <button onclick="colorAllParagraphs()" class="w3-button w3-green">HIGHLIGHT</button>
+    <h1 class="w3-wide section-title">UIREN</h1>
+    <p class="w3-opacity"><i>We create platform for people.</i></p>
+    <p class="w3-justify">
+      Uiren is a platform that helps students learn new language, practice, and track progress.
+      Our mission is <strong>simple</strong>: make learning clear and motivating.
+      We believe <em>consistency</em> beats hours-long lessons.
+      <span class="mini-note">Founded in 2026.</span>
+    </p>
+    <br>
+    <hr>
+    <h2 class="w3-wide">How it works</h2>
+    <ol class="w3-left-align">
+      <li>Choose a goal</li>
+      <li>Show up daily</li>
+      <li>Track your progress</li>
+    </ol>
+    <h3 class="w3-wide">Features</h3>
+    <ul class="w3-left-align">
+      <li>Individual track</li>
+      <li>Practice tasks</li>
+      <li>Reward system</li>
+    </ul>
+    <pre class="hours">
+Office hours:
+Mon–Fri 09:00–18:00
+Sat     10:00–14:00
+    </pre>
+  </section>
+
+  <section class="w3-container w3-content w3-padding-64 page-section" style="max-width:800px" id="team">
+    <h2 class="w3-wide w3-center section-title">TEAM</h2>
+    <p class="w3-opacity w3-center"><i>Small team, big focus on usability.</i></p>
+
+    <div class="w3-row w3-padding-32 team-grid">
+      <div class="w3-third">
+        <p>CEO</p>
+        <img src="images/4photo.jpg" class="w3-round w3-margin-bottom team-photo" alt="CEO" style="width:60%">
+        <p><em>Product & strategy</em></p>
+      </div>
+
+      <div class="w3-third">
+        <p>CTO</p>
+        <img src="images/4photo.jpg" class="w3-round w3-margin-bottom team-photo" alt="CTO" style="width:60%">
+        <p><em>Engineering</em></p>
+      </div>
+
+      <div class="w3-third">
+        <p>Designer</p>
+        <img src="images/4photo.jpg" class="w3-round team-photo" alt="Designer" style="width:60%">
+        <p><em>UX/UI</em></p>
+      </div>
+    </div>
+  </section>
+
+  <section class="w3-black page-section" id="services">
+    <div class="w3-container w3-content w3-padding-64" style="max-width:800px">
+      <h2 class="w3-wide w3-center section-title">SERVICES</h2>
+      <p class="w3-opacity w3-center"><i>Pick what fits your pace.</i></p><br>
+
+      <ul class="w3-ul w3-border w3-white w3-text-grey">
+        <li class="w3-padding">Speaking practice <span class="w3-tag w3-red w3-margin-left">New</span></li>
+        <li class="w3-padding">Increasing vocabulary <span class="w3-tag w3-red w3-margin-left">Popular</span></li>
+        <li class="w3-padding">AI assistant <span class="w3-badge w3-right w3-margin-right">!</span></li>
+      </ul>
+
+      <table class="pricing-table">
+        <caption>Monthly Pricing</caption>
+        <tr>
+          <th>Plan</th>
+          <th>Price</th>
+          <th>Best for</th>
+        </tr>
+        <tr>
+          <td>Starter</td>
+          <td>₸0</td>
+          <td>Trying it out</td>
+        </tr>
+        <tr>
+          <td>Pro</td>
+          <td>₸4990</td>
+          <td>Serious prep</td>
+        </tr>
+      </table>
+
+      <div class="w3-third w3-margin-bottom">
+        <img src="images/5photo.jpg" alt="Reports" style="width:100%" class="w3-hover-opacity">
+        <div class="w3-container w3-white">
+          <p><b>Reports</b></p>
+          <p class="w3-opacity">See your progress</p>
+          <p>Weekly feedback so you know what to improve.</p>
+          <button class="w3-button w3-black w3-margin-bottom"
+            onclick="document.getElementById('ticketModal').style.display='block'">View Plans</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="w3-container w3-content w3-padding-64 page-section" style="max-width:800px" id="quiz">
+    <h2 class="w3-wide w3-center section-title">QUIZ & DISCOUNT</h2>
+    <p class="w3-opacity w3-center"><i>Answer the quiz and get a discount for the Pro plan.</i></p>
+
+    <div class="quiz-box">
+      <p><strong>Question 1:</strong> Which habit helps language learning the most?</p>
+      <label><input type="radio" name="q1" value="wrong"> Study once a month</label><br>
+      <label><input type="radio" name="q1" value="correct"> Daily practice</label><br>
+      <label><input type="radio" name="q1" value="wrong"> Skip revision</label>
+
+      <p><strong>Question 2:</strong> Which section of Uiren shows your weekly improvement?</p>
+      <label><input type="radio" name="q2" value="correct"> Reports</label><br>
+      <label><input type="radio" name="q2" value="wrong"> Map</label><br>
+      <label><input type="radio" name="q2" value="wrong"> Contact</label>
+
+      <p><strong>Question 3:</strong> Which plan costs ₸4990?</p>
+      <label><input type="radio" name="q3" value="wrong"> Starter</label><br>
+      <label><input type="radio" name="q3" value="correct"> Pro</label><br>
+      <label><input type="radio" name="q3" value="wrong"> Free trial only</label>
+
+      <div class="w3-margin-top">
+        <button id="checkQuizBtn" class="w3-button w3-black cta" type="button">CHECK QUIZ</button>
+        <button id="clearQuizBtn" class="w3-button w3-light-grey" type="button">RESET</button>
+      </div>
+
+      <p id="quizResult" class="result-box">Your result will appear here.</p>
+      <p id="discountMessage" class="result-box">Discount information will appear here.</p>
+      <p id="additional">Key information</p>
+    </div>
+    <button onclick="showAppInfo()" class="w3-button w3-blue">SHOW INFO</button>
+    <button onclick="addResultMessage()" class="w3-button w3-green">
+      ADD MESSAGE
+    </button>
+
+    <button onclick="removeMessages()" class="w3-button w3-red">
+      REMOVE MESSAGE
+    </button>
+    <div class="calculator-box">
+      <h3 class="w3-wide">Discount calculator</h3>
+      <p class="mini-note">The calculator uses the discount you earned from the quiz.</p>
+      <p>
+        <label for="monthsInput">Months:</label>
+        <input class="w3-input w3-border" id="monthsInput" type="number" min="1" placeholder="Enter number of months">
+      </p>
+      <button id="calculateBtn" class="w3-button w3-teal" type="button">CALCULATE FINAL PRICE</button>
+      <p id="priceResult" class="result-box">Final price will appear here.</p>
+    </div>
+
+    <div class="w3-panel w3-pale-yellow">
+      <p><strong>Discount rule:</strong> 0 correct = 0%, 1 correct = 5%, 2 correct = 10%, 3 correct = 15%.</p>
+    </div>
+  </section>
+  <section class="w3-container w3-content w3-padding-64 page-section" style="max-width:800px" id="register">
+    <h2 class="w3-wide w3-center section-title">REGISTER</h2>
+    <p class="w3-opacity w3-center"><i>Create an account to get your plan.</i></p>
+
+    <form class="register-form" action="/action_page.php" target="_blank">
+      <p><input class="w3-input w3-border" type="text" placeholder="Full name" required name="FullName"></p>
+      <p><input class="w3-input w3-border" type="email" placeholder="Email" required name="Email"></p>
+
+      <p class="w3-left-align">
+        <label class="form-label">Goal:</label><br>
+        <input type="radio" name="Goal" value="Exam" required> Exam prep
+        <input type="radio" name="Goal" value="Skills"> Skills
+      </p>
+
+      <p class="w3-left-align">
+        <input type="checkbox" class="checked" name="Updates" value="Yes">
+        <label class="lowercase-label">I want updates</label>
+      </p>
+      <button class="w3-button w3-black cta" type="submit" style="letter-spacing:2px;">
+        CREATE ACCOUNT
+      </button>
+    </form>
+  </section>
+
+  <section class="w3-container w3-content w3-padding-64 page-section" style="max-width:800px" id="video">
+    <h2 class="w3-wide w3-center section-title">DEMO VIDEO</h2>
+    <p class="w3-opacity w3-center"><i>Short preview of the platform.</i></p>
+
+    <video controls class="promo-video">
+      <source src="demovid.MOV" type="video/mp4">
+      Your browser does not support the video tag.
+    </video>
+  </section>
+
+  <div id="ticketModal" class="w3-modal">
+    <div class="w3-modal-content w3-animate-top w3-card-4">
+      <header class="w3-container w3-teal w3-center w3-padding-32">
+        <span onclick="document.getElementById('ticketModal').style.display='none'"
+              class="w3-button w3-teal w3-xlarge w3-display-topright">×</span>
+        <h2 class="w3-wide"><i class="fa fa-suitcase w3-margin-right"></i>Plans</h2>
+      </header>
+      <div class="w3-container">
+        <p><label><i class="fa fa-shopping-cart"></i> Pro plan, ₸4990 per month</label></p>
+        <input class="w3-input w3-border" type="text" placeholder="How many months?">
+        <p><label><i class="fa fa-user"></i> Send To</label></p>
+        <input class="w3-input w3-border" type="email" placeholder="Enter email">
+        <button class="w3-button w3-block w3-teal w3-padding-16 w3-section w3-right">
+          PAY <i class="fa fa-check"></i>
+        </button>
+        <button class="w3-button w3-red w3-section"
+                onclick="document.getElementById('ticketModal').style.display='none'">
+          Close <i class="fa fa-remove"></i>
+        </button>
+        <p class="w3-right">Need <a href="#contact" class="w3-text-blue">help?</a></p>
+      </div>
+    </div>
+  </div>
+
+  <section class="w3-container w3-content w3-padding-64 page-section" style="max-width:800px" id="contact">
+    <h2 class="w3-wide w3-center section-title">CONTACT</h2>
+    <p class="w3-opacity w3-center"><i>Questions? Drop a note!</i></p>
+    <div class="w3-row w3-padding-32">
+      <div class="w3-col m6 w3-large w3-margin-bottom">
+        <i class="fa fa-map-marker" style="width:30px"></i> Astana, KZ<br>
+        <i class="fa fa-phone" style="width:30px"></i> Phone: +7 700 000 00 00<br>
+        <i class="fa fa-envelope" style="width:30px"> </i> Email: hello@aurora.kz<br>
+      </div>
+
+      <div class="w3-col m6">
+        <form action="/action_page.php" target="_blank">
+          <div class="w3-row-padding" style="margin:0 -16px 8px -16px">
+            <div class="w3-half">
+              <input class="w3-input w3-border" type="text" placeholder="Name" required name="Name">
+            </div>
+            <div class="w3-half">
+              <input class="w3-input w3-border" type="email" placeholder="Email" required name="Email">
+            </div>
+          </div>
+          <input class="w3-input w3-border" type="text" placeholder="Message" required name="Message">
+          <button class="w3-button w3-black w3-section w3-right" type="submit">SEND</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <section class="w3-container w3-content w3-padding-64 page-section" style="max-width:800px" id="map">
+    <h2 class="w3-wide w3-center section-title">MAP</h2>
+    <p class="w3-opacity w3-center"><i>Where we are located.</i></p>
+
+    <iframe
+      class="map-frame"
+      src="https://www.google.com/maps?q=Astana%20Kazakhstan&output=embed"
+      loading="lazy"
+      allowfullscreen>
+    </iframe>
+  </section>
+
+</main>
+
+<footer class="w3-container w3-padding-64 w3-center w3-opacity w3-light-grey w3-xlarge">
+  <i class="fa fa-facebook-official w3-hover-opacity"></i>
+  <a href="https://www.instagram.com/uiren.app?igsh=MTZnc21iMmRvY2NmZA==" target="_blank"><i class="fa fa-instagram w3-hover-opacity"></i></a>
+  <i class="fa fa-snapchat w3-hover-opacity"></i>
+  <i class="fa fa-pinterest-p w3-hover-opacity"></i>
+  <i class="fa fa-twitter w3-hover-opacity"></i>
+  <i class="fa fa-linkedin w3-hover-opacity"></i>
+  <p class="w3-medium">Powered by <a href="https://www.w3schools.com/w3css/default.asp" target="_blank">w3.css</a></p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
